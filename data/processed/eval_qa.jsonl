@@ -1,0 +1,5 @@
+{"question": "What minimum attendance is needed for final exam eligibility in CS101?", "answer": "Students should maintain at least 75% attendance to remain eligible for the final exam.", "sources": ["data/raw/cs101_course_policy.md", "data/raw/cs101_faq.txt"]}
+{"question": "How many assignments are included in CS101?", "answer": "There are 5 programming assignments in CS101.", "sources": ["data/raw/cs101_course_policy.md", "data/raw/cs101_faq.txt"]}
+{"question": "What is the late submission penalty for assignments?", "answer": "Late submissions receive a penalty of 10% per day up to 3 days, and after 3 days submissions are not accepted.", "sources": ["data/raw/cs101_course_policy.md", "data/raw/cs101_faq.txt"]}
+{"question": "Which week has the midterm examination?", "answer": "Week 6 has the midterm examination.", "sources": ["data/raw/cs101_schedule.md"]}
+{"question": "What percentage of the grade is from the final exam?", "answer": "The final exam contributes 35% to the total grade.", "sources": ["data/raw/cs101_course_policy.md", "data/raw/cs101_faq.txt"]}

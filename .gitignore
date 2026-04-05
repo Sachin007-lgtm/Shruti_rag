@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.vscode/
+.ipynb_checkpoints/
+outputs/*.csv
+outputs/*.md
+data/vectorstores/

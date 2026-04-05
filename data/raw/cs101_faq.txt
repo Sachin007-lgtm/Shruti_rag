@@ -1,0 +1,11 @@
+Q: How many assignments are there?
+A: There are 5 programming assignments in CS101.
+
+Q: What is the late penalty for assignments?
+A: 10% per day up to 3 days. Submissions after 3 days are not accepted.
+
+Q: What is the final exam weight?
+A: The final exam contributes 35% to the total grade.
+
+Q: What attendance is required?
+A: Students should maintain at least 75% attendance to remain eligible for the final exam.
